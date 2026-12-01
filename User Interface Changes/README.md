@@ -58,9 +58,3 @@ scopeplus.install(p)    # adds the scopeplus features to this PyRPL session/GUI
 - Call `install(p)` **after** `Pyrpl(...)` and **every session**: it is not saved in the config.
 - After editing an add-on, restart the kernel and run both lines again.
 - Keep add-ons in their own folder in the repo (e.g. `addons/`) so they stay separate from the PyRPL source.
-
-p = Pyrpl(hostname="169.254.xxx.xxx", config="my_config.yml")
-scopeplus.install(p)    # adds the scopeplus features to this PyRPL session/GUI
-Call install(p) after Pyrpl(...) and every session: it is not saved in the config.
-After editing an add-on, restart the kernel and run both lines again.
-Keep add-ons in their own folder in the repo (e.g. addons/) so they stay separate from the PyRPL source.
