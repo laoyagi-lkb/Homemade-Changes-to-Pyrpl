@@ -54,6 +54,8 @@ source red_pitaya_vivado.tcl
 
 Use forward slashes in the path. The build takes several minutes. Check the log for errors: a typo in a port name usually shows up here.
 
+Note that Vivado is a VERY heavy software (hundreds of Gigas), it might already be installed on your lab PC.
+
 ### 3. Get the `.bin`
 
 If the build doesn't output a `.bin` directly, the bitstream is inside `sdk/red_pitaya.xsa`:
