@@ -225,16 +225,5 @@ python -m scopeplus.na_demo         # NA+ on a simulated cavity lock
 
 ---
 
-## Status
-
-| Panel | Tested on |
-|---|---|
-| Scope+ | real Red Pitaya |
-| Spectrum+ | real Red Pitaya |
-| NA+ | real Red Pitaya (Generic, Plant + loop); simulation for safety abort and adaptive averaging |
-| Multi-cursors, dBm/Hz units (v0.3.2) | simulation and PyRPL's simulated board |
-
-The full documentation of every control is in `scopeplus_project/README.md`
-inside the zip.
 
 Built on [PyRPL](https://github.com/lneuhaus/pyrpl) (GPL-3.0).
