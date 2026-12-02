@@ -1,4 +1,4 @@
-<img width="1160" height="966" alt="image" src="https://github.com/user-attachments/assets/7386e275-e53f-40a3-bf0b-97e37253ff94" /><img width="1160" height="966" alt="image" src="https://github.com/user-attachments/assets/36d3af2a-c710-48e5-a3b8-18c2d9763d5f" /># Scope+, Spectrum+ and NA+ — new panels for PyRPL
+# Scope+, Spectrum+ and NA+ — new panels for PyRPL
 
 Three panels added to the PyRPL window, **next to** the original ones:
 
