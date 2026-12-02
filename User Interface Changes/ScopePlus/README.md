@@ -1,4 +1,4 @@
-# Scope+, Spectrum+ and NA+ — new panels for PyRPL
+<img width="1160" height="966" alt="image" src="https://github.com/user-attachments/assets/7386e275-e53f-40a3-bf0b-97e37253ff94" /><img width="1160" height="966" alt="image" src="https://github.com/user-attachments/assets/36d3af2a-c710-48e5-a3b8-18c2d9763d5f" /># Scope+, Spectrum+ and NA+ — new panels for PyRPL
 
 Three panels added to the PyRPL window, **next to** the original ones:
 
@@ -7,6 +7,10 @@ Three panels added to the PyRPL window, **next to** the original ones:
 | **scope+** | Oscilloscope: mouse zoom per channel, roll mode, cursors, measurements, file saving |
 | **spectrum+** | Noise spectrum of a lock from ~0.01 Hz to 100 kHz, cumulative RMS, calibrated in Hz or linewidths |
 | **na+** | Network analyzer for lock loops: open-loop gain, unity-gain frequency, phase and gain margins, plant measurement, resonance fit |
+
+<img width="1160" height="966" alt="image" src="https://github.com/user-attachments/assets/ade13028-3589-4c7e-a053-692f16b56013" />
+
+<img width="1280" height="686" alt="image" src="https://github.com/user-attachments/assets/51b7c7d7-6a12-4580-805b-fa6ff2d765c6" />
 
 PyRPL's own files are not modified. The original `scope`, `spectrumanalyzer` and
 `networkanalyzer` stay in the Modules menu and work as before.
