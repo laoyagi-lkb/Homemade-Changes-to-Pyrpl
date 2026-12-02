@@ -16,6 +16,7 @@ If you don't need anything custom, skip to [Part D](#part-d-load-the-bitstream-i
 | `bitstreams/red_pitaya_ttl_all_pids.bin` | all PIDs |
 | `bitstreams/red_pitaya_ttl_pid2.bin` | pid2 only |
 | `bitstreams/red_pitaya_ttl_pid1.bin` | pid1 only |
+| `bitstreams/red_pitaya_ttl_iq.bin` | all pids + iq module |
 
 For another combination, follow Parts A–C.
 
